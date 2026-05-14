@@ -72,5 +72,5 @@ Full-stack recruitment platform with role-based workflows.
 
 ## 📫 Connect With Me
 
-- LinkedIn: YOUR_LINKEDIN
+- LinkedIn: https://www.linkedin.com/in/eswar-babu-ettaligalla-646452384/
 - Email: eswarbabuettaligalla@gmail.com
