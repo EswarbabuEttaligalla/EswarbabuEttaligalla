@@ -113,7 +113,6 @@ I enjoy problems where correctness matters: *How do you prove a skill is verifie
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=EswarbabuEttaligalla&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a1128)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=EswarbabuEttaligalla&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a1128)
-![GitHub Streak](https://streak-stats.demolab.com?user=EswarbabuEttaligalla&theme=tokyonight&hide_border=true&background=0a1128)
 
 </div>
 
