@@ -58,7 +58,7 @@ I enjoy problems where correctness matters: *How do you prove a skill is verifie
 `FastAPI · React · Chroma · PostgreSQL · Redis · Docker`
 > Hybrid retrieval, reranking, refresh-token auth, analytics, Dockerized deployment. **Live:** https://eswar-rag.vercel.app
 
-*Also: [btp](https://github.com/EswarbabuEttaligalla/btp) — ECC lightweight authentication for wireless medical sensor networks, implemented from the Sensors 2025 paper.*
+*Also: [MedResilience](https://github.com/EswarbabuEttaligalla/med-resilience) — hybrid P-256 + ML-KEM-768 key establishment with layered ML intrusion detection for medical IoT telemetry, evaluated on CICIoT2023 (Random Forest 79.44% accuracy on 5,088 held-out flows; 168 test functions).*
 
 ## Engineering Highlights
 
